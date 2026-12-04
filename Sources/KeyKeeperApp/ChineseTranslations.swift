@@ -2,6 +2,7 @@
 extension AppL10n {
     static let chinese: [String: String] = [
         // 使用权限与记录详情：仅展示已有元数据，不读取秘密。
+        "Community support": "社区支持",
         "Usage permissions": "使用权限",
         "Who may use which key. Select one to see its scope or revoke it.": "谁能用哪把 key。点开一条看范围，或撤销。",
         "Permission details": "授权详情",

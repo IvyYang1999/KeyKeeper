@@ -167,6 +167,10 @@ struct SettingsPage: View {
             SettingsDivider()
             UpdatesSettingsRows(updateController: updateController)
             SettingsDivider()
+            SettingsRow(title: L("Community support")) {
+                Link("Discord", destination: URL(string: "https://discord.gg/7AAe8QQEqe")!)
+            }
+            SettingsDivider()
             SettingsRow(title: L("Welcome guide"),
                         detail: L("Adding your first key, importing, and connecting an AI tool.")) {
                 Button(L("Show again")) { onShowSetup() }
