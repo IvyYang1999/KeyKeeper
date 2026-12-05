@@ -168,7 +168,10 @@ struct SettingsPage: View {
             UpdatesSettingsRows(updateController: updateController)
             SettingsDivider()
             SettingsRow(title: L("Community support")) {
-                Link("Discord", destination: URL(string: "https://discord.gg/7AAe8QQEqe")!)
+                HStack(spacing: 12) {
+                    Link("Discord", destination: URL(string: "https://discord.gg/7AAe8QQEqe")!)
+                    Link("Telegram", destination: URL(string: "https://t.me/+E8CwJ8B5GgIxNzhl")!)
+                }
             }
             SettingsDivider()
             SettingsRow(title: L("Welcome guide"),
